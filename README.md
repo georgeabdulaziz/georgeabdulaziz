@@ -34,9 +34,8 @@ Here are some of the live web applications and games I've built from the ground 
 * **Location:** 📍 Toronto, ON, Canada
 
 ---
-
-### 📊 GitHub Stats
-![George's GitHub Stats](https://github-readme-stats.vercel.app/api?username=georgeabdulaziz&show_icons=true&theme=tokyonight&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=georgeabdulaziz&layout=compact&theme=tokyonight)
+## 📊 GitHub Stats
+![George's GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=georgeabdulaziz&show_icons=true&theme=tokyonight&count_private=true)
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=georgeabdulaziz&layout=compact&theme=tokyonight)
 
 *“Optimizing systems for scale, one socket connection at a time.”*
