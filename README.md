@@ -22,9 +22,12 @@ Here are some of the live web applications and games I've built from the ground 
 
 ## 🛠️ Tech Stack & Tools
 
-* **Backend & Real-Time:** Node.js, Express, WebSockets / Socket.io
-* **Databases & Hosting:** PostgreSQL, cPanel, Cloud Infrastructure (Oracle Cloud, Ampere A1 Compute)
-* **Frontend & Web:** HTML5, CSS3, JavaScript (ES6+), WebP Optimization
+* **Languages & Core:** JavaScript (ES6+), TypeScript, Java, Python, C#, C++, SQL (PostgreSQL, MySQL, SQLite), HTML5, CSS3/SCSS, JSON
+* **Backend & Real-Time:** Node.js, Express.js, Spring Boot, WebSockets, Socket.io, ASP.NET, Django, GraphQL
+* **Frontend & Mobile:** React, Angular, Next.js, Redux, React Native, JavaFX, Pixi.js, Vite
+* **Cloud & DevOps:** Oracle Cloud (Ampere A1 ARM Compute), AWS (EC2, S3, SES, Amplify), Microsoft Azure, Docker, Linux/Unix, PM2, Nginx, GitHub Actions, TravisCI, Terraform
+* **Databases & Architecture:** PostgreSQL, MySQL, MongoDB, SQLite, Railway, Knex.js
+* **Hosting, Web & Design:** Cloudflare, cPanel, Namecheap, WordPress, Postman, Workbench, Stripe, Braintree, PayPal, Cursor, VS Code, Android Studio, Xcode, Figma, Draw.io
 
 ---
 
